@@ -1,0 +1,6 @@
+#!/bin/sh
+
+# if folder data doesn't exist, create it
+mkdir -p "$(pwd)/data"
+
+podman run -it --rm -v "$(pwd)/data":/data httrack-docker bash
